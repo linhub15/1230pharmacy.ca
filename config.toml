@@ -1,9 +1,13 @@
 baseURL = "https://1230pharmacy.ca"
-languageCode = "en-us"
+locale = "en-us"
 title = "1230 Pharmacy and Travel Clinic"
 
 # sitemap.xml
 disableKinds = ["taxonomy"]
+
+[security]
+    # The site keeps hand-written HTML pages in content/.
+    allowContent = ['! ^text/org$']
 
 [params]
     description = """\
@@ -21,4 +25,4 @@ disableKinds = ["taxonomy"]
     gtag = "G-KMRPZ9G72S"
 
     [params.social]
-    facebook = "https://www.facebook.com/1230-Pharmacy-106712311521954/" 
+    facebook = "https://www.facebook.com/1230-Pharmacy-106712311521954/"

@@ -2,7 +2,7 @@
   <h2 class="text-secondary text-center fw-bold my-3">Testimonials</h2>
   <div class="row gx-md-5">
     <!-- figure out how to do range of max 3? EASY -->
-    {{ range $idx, $review := first 4 .Site.Data.reviews}}
+    {{ range $idx, $review := first 4 hugo.Data.reviews }}
     <div class="col-md-3 my-3"
       data-aos="fade"
       data-aos-delay="{{mul $idx 150}}"

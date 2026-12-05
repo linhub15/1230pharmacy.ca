@@ -1,5 +1,9 @@
 # Dev
-* `hugo serve`
+
+Install Hugo and [Dart Sass](https://gohugo.io/functions/css/sass/#dart-sass). Make sure the `sass` executable is on your `PATH` so Hugo can compile the site's SCSS.
+
+* `hugo` builds the site into `public/`.
+* `hugo serve` starts the local preview with live reload.
 
 ## 3rd Party Dependencies
 * Bootstrap v5.1.1
